@@ -6,6 +6,8 @@ description: "Cross-entropy, KL divergence and mutual information explained, why
 
 <div class="lesson-meta" markdown>
 **Phase 8 · Lesson 2** · ⏱ ~3.5 hours · Needs: [Entropy](entropy.md), [Estimation, MLE and MAP](../statistics/estimation.md)
+
+:material-book-open-variant: **Read alongside:** MacKay, [*ITILA*](https://www.inference.org.uk/itila/) Ch. 2 and 8 · [lecture videos](https://www.inference.org.uk/itprnn_lectures/)
 </div>
 
 Entropy measures the uncertainty of one distribution. ML is constantly *comparing* distributions:

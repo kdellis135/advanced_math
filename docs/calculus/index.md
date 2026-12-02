@@ -32,3 +32,12 @@ The derivative is the slope of that line. Nearly everything in this phase, and i
     - **The chain rule is backpropagation.** You'll prove it here in one variable; Phase 4 generalizes it.
     - **Integrals are expectations.** Every average over a continuous distribution is an integral.
     - **Taylor expansions** explain why gradient descent works for small steps, why Newton's method is fast, and why $\log(1+x) \approx x$ shows up in so many derivations.
+
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 8 weeks** at 8–10 hours a week. Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**18.01SC** Single Variable Calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) | All of it, sessions 1–101. Skim Unit 4 (integration techniques) after substitution and parts. **Don't skip Unit 5 (Taylor series).** | [playlist](https://www.youtube.com/playlist?list=PL590CCC2BC5AF3BC1) | [download](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/download/) |
+
+    ✅ Done when you can write the second-order Taylor expansion of any smooth function and say what each term means.

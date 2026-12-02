@@ -107,6 +107,17 @@ Every lesson tells you which of these ideas it is using, so the pieces connect i
 
 </div>
 
+## Study it with MIT
+
+Every lesson links the matching MIT OpenCourseWare lecture videos, and every phase page lists its MIT course with the playlist and the official notes. The [roadmap](start/roadmap.md#the-study-plan-week-by-week) turns this into a week-by-week plan: about **12 months** of math at 8–10 hours a week.
+
+## After the math
+
+Once Phase 8 is done you have all the math that machine learning uses. Continue with MIT's ML track, **6.036 → 15.773 → 6.7960** (about 6 more months), then build a language model yourself with the companion site [LLM Deep Dive](https://kdellis135.github.io/llm_deep_dive/).
+
+[The ML track :material-arrow-right:](start/roadmap.md#after-phase-8-the-ml-track){ .md-button }
+[LLM Deep Dive :material-open-in-new:](https://kdellis135.github.io/llm_deep_dive/){ .md-button }
+
 ## Reference
 
 Keep these open while you work through the phases.

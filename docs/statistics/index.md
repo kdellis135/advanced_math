@@ -32,3 +32,13 @@ Once you see this, deep learning's design choices stop looking like arbitrary tr
 
 !!! tip "Prerequisites"
     All of [Phase 5](../probability/index.md), plus [Matrix calculus](../multivariable/matrix-calculus.md) for the regression derivations.
+
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 5 weeks** at 8–10 hours a week. Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**18.05** Introduction to Probability and Statistics](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/) | Classes 10–26: MLE, Bayesian updating, NHST, confidence intervals, bootstrap, regression. | none (use 6.041SC) | [download](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/download/) |
+    | [**6.041SC** Probabilistic Systems Analysis (Tsitsiklis)](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) | Lectures 21–25: Bayesian and classical inference, from a second angle. | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP61MdtwGTqZA0MreSaDybji8) | [download](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/download/) |
+
+    ✅ Done when you can derive the MLE for a Gaussian and explain MAP as MLE plus a prior.

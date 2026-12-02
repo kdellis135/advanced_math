@@ -6,6 +6,8 @@ description: "The determinant as the factor by which a matrix scales volume: its
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 5** · ⏱ ~2.5 hours · Needs: [Vector spaces, basis, rank](vector-spaces.md)
+
+:material-youtube: **MIT lectures:** 18.06 [L18 Properties](https://www.youtube.com/watch?v=srxexLishgY) · [L19 Formulas and cofactors](https://www.youtube.com/watch?v=23LLB9mNJvc) · [L20 Cramer's rule and volume](https://www.youtube.com/watch?v=QNpj-gOXW9M)
 </div>
 
 The determinant is usually taught as a formula to memorize. It's really an answer to a geometric question:

@@ -6,6 +6,8 @@ description: "Vectors as lists and as arrows: length, the dot product and angles
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 1** · ⏱ ~2.5 hours · Needs: [Exponentials, logarithms and trig](../foundations/exp-log-trig.md) (cosine), high-school geometry
+
+:material-youtube: **MIT lectures:** 18.06 [L1 Geometry of linear equations](https://www.youtube.com/watch?v=J7DzL2_Na80) · 18.02 [Dot product](https://www.youtube.com/watch?v=PxCxlsl_YwY)
 </div>
 
 A vector is a list of numbers, and also an arrow. Being able to switch between the two views at will is most of the skill of linear algebra.

@@ -36,5 +36,15 @@ Choose a clever basis (eigenvectors, singular vectors) and the function becomes 
 
 </div>
 
-!!! tip "Companion resources"
-    Gilbert Strang's MIT 18.06 lectures and 3Blue1Brown's *Essence of Linear Algebra* videos pair perfectly with this phase. See [Free resources](../reference/resources.md).
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 11 weeks** at 8–10 hours a week (the longest phase). Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**18.06SC** Linear Algebra (Strang)](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) | All 34 lectures, in order. | [playlist](https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8) | [download](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/download/) |
+    | [**18.065** Matrix Methods in Data Analysis and ML (Strang)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) | Then lectures 1–9: SVD, Eckart–Young (low rank), norms, least squares. Use the transcripts and Strang's ZoomNotes. | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k) | [download](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/download/) |
+
+    ✅ Done when you can explain the SVD geometrically and say why PCA = the SVD of centered data.
+
+!!! tip "For intuition"
+    Watch 3Blue1Brown's [*Essence of Linear Algebra*](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) before or alongside each lesson.

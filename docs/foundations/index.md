@@ -30,3 +30,12 @@ University courses assume you can read a proof and parse $\forall \varepsilon > 
     - **Summation notation** is how every loss function is written: $L = \frac{1}{n}\sum_{i=1}^n \ell(y_i, \hat y_i)$.
     - **Induction** is how you prove algorithms correct.
     - **Complex numbers** are behind the Fourier transform, eigenvalues of rotations, and rotary position embeddings (RoPE) in Transformers.
+
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 3 weeks** at 8–10 hours a week. Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**6.042J** Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) | Unit 1, sessions 1–11: proofs, logic, sets, induction. Skip state machines if short on time. | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ) | [download](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/download/) |
+
+    ✅ Done when you can write a clean induction proof and a proof by contradiction without notes.

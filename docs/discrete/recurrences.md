@@ -6,6 +6,8 @@ description: "Recurrences for divide-and-conquer algorithms: analyzing merge sor
 
 <div class="lesson-meta" markdown>
 **Phase 9 · Lesson 2** · ⏱ ~3 hours · Needs: [Asymptotics and Big-O](asymptotics.md), induction from [Logic and proofs](../foundations/logic-and-proofs.md)
+
+:material-book-open-variant: **Read alongside:** 6.042J [Session 23–24 readings](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/download/) (sums, asymptotics, recurrences) · [video series](https://www.youtube.com/playlist?list=PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ)
 </div>
 
 Recursive algorithms solve a problem by solving smaller copies of it.

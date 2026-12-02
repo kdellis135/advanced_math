@@ -6,6 +6,8 @@ description: "Using derivatives: finding extrema, the mean value theorem, concav
 
 <div class="lesson-meta" markdown>
 **Phase 2 · Lesson 3** · ⏱ ~3 hours · Needs: [Derivatives](derivatives.md)
+
+:material-youtube: **MIT lectures:** 18.01 [Linear approximation](https://www.youtube.com/watch?v=BSAA0akmPEU) · [Quadratic approximation](https://www.youtube.com/watch?v=eRCN3daFCmU) · [Optimization](https://www.youtube.com/watch?v=YN7k_bXXggY) · [Newton's method, mean value theorem](https://www.youtube.com/watch?v=4Q37iOyBq44) · [L'Hôpital](https://www.youtube.com/watch?v=PNTnmH6jsRI)
 </div>
 
 Derivatives earn their keep by answering three kinds of question:

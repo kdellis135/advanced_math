@@ -6,6 +6,8 @@ description: "Big-O, Big-Omega and Big-Theta defined precisely, the growth hiera
 
 <div class="lesson-meta" markdown>
 **Phase 9 · Lesson 1** · ⏱ ~2.5 hours · Needs: [Logic and proofs](../foundations/logic-and-proofs.md), [Exponentials and logarithms](../foundations/exp-log-trig.md); L'Hôpital from [Using derivatives](../calculus/applications.md) helps
+
+:material-youtube: **MIT lectures:** 6.042J [Arithmetic sums](https://www.youtube.com/watch?v=v6axtBS6IF8) · [Integral method](https://www.youtube.com/watch?v=EegG5TPL29c) · [Asymptotic notation](https://www.youtube.com/watch?v=CWkh5kb4TGc) · [Asymptotic properties](https://www.youtube.com/watch?v=HeyEK0TWiBw)
 </div>
 
 How fast is an algorithm? Wall-clock time depends on the machine, the language and the compiler.

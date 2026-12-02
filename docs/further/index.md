@@ -31,3 +31,12 @@ description: "Phase 10 of a free math course: differential equations and Fourier
 2. [Fourier series and transforms](fourier.md): orthogonality of sines, frequency decomposition, convolution, the FFT.
 
 </div>
+
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 8 weeks** at 8–10 hours a week (optional for ML). Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**18.03SC** Differential Equations](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/) | Sessions 0–35: first-order ODEs → oscillators → **Fourier series and Laplace transform** → first-order systems (matrix exponentials, phase portraits). | [playlist](https://www.youtube.com/playlist?list=PL64BDFBDA2AF24F7E) | [download](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/download/) |
+
+    ✅ Helpful before diffusion models: gradient flow, diffusion and state-space models are all differential equations.

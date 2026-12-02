@@ -6,6 +6,8 @@ description: "Gradient descent explained: the descent lemma, ill-conditioning, c
 
 <div class="lesson-meta" markdown>
 **Phase 7 · Lesson 2** · ⏱ ~4 hours · Needs: [Convexity and Jensen](convexity.md), [The Hessian](../multivariable/hessian.md), [Limit theorems](../probability/limit-theorems.md) (for SGD)
+
+:material-youtube: **MIT lectures:** 18.065 [L22 Gradient descent](https://www.youtube.com/watch?v=AeRwohPuUHQ) · [L23 Momentum](https://www.youtube.com/watch?v=wrEcHhoJxjM) · [L25 SGD](https://www.youtube.com/watch?v=k3AiUhwHQ28)
 </div>
 
 Gradient descent is the simplest optimization algorithm, and in its stochastic form it trains nearly every neural network.

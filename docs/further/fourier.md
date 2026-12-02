@@ -6,6 +6,8 @@ description: "Fourier series and transforms as linear algebra: functions as vect
 
 <div class="lesson-meta" markdown>
 **Phase 10 · Lesson 2** · ⏱ ~4 hours · Needs: [Integrals](../calculus/integrals.md), [Complex numbers](../foundations/complex-numbers.md), [Orthogonality](../linear-algebra/orthogonality.md)
+
+:material-youtube: **MIT lectures:** 18.03SC [Computing Fourier series](https://www.youtube.com/watch?v=jzzpxqVohhI) · [Convolution](https://www.youtube.com/watch?v=IGk-7EKR35A) · 18.06 [L26 FFT](https://www.youtube.com/watch?v=M0Sa8fLOajA) · 18.065 [L31 Fourier matrix](https://www.youtube.com/watch?v=1pFv7e9xtHo)
 </div>
 
 Joseph Fourier claimed in 1807 that *any* periodic function, even one with jumps, can be written as a sum of sines and cosines. It sounded absurd, and it turned out to be one of the most useful ideas in science.

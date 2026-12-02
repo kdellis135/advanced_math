@@ -6,6 +6,8 @@ description: "The probability distributions that matter most: Bernoulli, binomia
 
 <div class="lesson-meta" markdown>
 **Phase 5 · Lesson 4** · ⏱ ~3 hours · Needs: [Random variables and expectation](random-variables.md), [Counting](counting.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L8 Continuous random variables](https://www.youtube.com/watch?v=mHfn_7ym6to) · [L13 Bernoulli process](https://www.youtube.com/watch?v=gMTiAeE0NCw) · [L14 Poisson process](https://www.youtube.com/watch?v=jsqSScywvMc)
 </div>
 
 A handful of distributions cover most of practice.

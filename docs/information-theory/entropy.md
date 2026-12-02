@@ -6,6 +6,8 @@ description: "Shannon entropy from first principles: surprise, why entropy uses 
 
 <div class="lesson-meta" markdown>
 **Phase 8 · Lesson 1** · ⏱ ~3 hours · Needs: [Random variables and expectation](../probability/random-variables.md), [Convexity and Jensen](../optimization/convexity.md)
+
+:material-book-open-variant: **Read alongside:** MacKay, [*Information Theory, Inference, and Learning Algorithms*](https://www.inference.org.uk/itila/) Ch. 2 and 4 · [lecture videos](https://www.inference.org.uk/itprnn_lectures/) 1–2
 </div>
 
 How much information is in a message? Shannon's insight was to ignore meaning and focus on **uncertainty**.

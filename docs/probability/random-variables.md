@@ -6,6 +6,8 @@ description: "Random variables, expectation, linearity of expectation, variance,
 
 <div class="lesson-meta" markdown>
 **Phase 5 · Lesson 3** · ⏱ ~3 hours · Needs: [Probability, conditioning and Bayes](foundations.md), [Integrals](../calculus/integrals.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L5 Discrete random variables](https://www.youtube.com/watch?v=3MOahpLxj6A) · [L6 Expectation and variance](https://www.youtube.com/watch?v=-qCEoqpwjf4) · [L8 Continuous random variables](https://www.youtube.com/watch?v=mHfn_7ym6to)
 </div>
 
 A random variable attaches a number to each outcome: the number of heads, a measurement, a model's loss on a random example.

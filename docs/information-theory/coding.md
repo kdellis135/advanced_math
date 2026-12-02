@@ -6,6 +6,8 @@ description: "Compression and coding: prefix-free codes, Kraft's inequality, Sha
 
 <div class="lesson-meta" markdown>
 **Phase 8 · Lesson 3** · ⏱ ~2.5 hours · Needs: [Entropy](entropy.md), [Cross-entropy and KL](kl-divergence.md)
+
+:material-book-open-variant: **Read alongside:** MacKay, [*ITILA*](https://www.inference.org.uk/itila/) Ch. 4–6 · [lecture videos](https://www.inference.org.uk/itprnn_lectures/) 2–4
 </div>
 
 Entropy was defined as average surprise. This lesson proves it has a hard operational meaning:

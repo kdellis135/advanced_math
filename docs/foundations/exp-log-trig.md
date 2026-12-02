@@ -6,6 +6,8 @@ description: "Exponentials, the number e, logarithms and trigonometry rebuilt fr
 
 <div class="lesson-meta" markdown>
 **Phase 1 · Lesson 3** · ⏱ ~3 hours · Needs: [Sets, functions and notation](sets-functions.md)
+
+:material-youtube: **MIT lectures:** 18.01 [Exponentials and logs](https://www.youtube.com/watch?v=9v25gg2qJYE) · [Derivatives of sin and cos](https://www.youtube.com/watch?v=kCPVBl953eY)
 </div>
 
 Three families of functions do most of the work in applied math:

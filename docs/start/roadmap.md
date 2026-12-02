@@ -1,5 +1,5 @@
 ---
-description: "The full roadmap of math for machine learning: how the ten phases depend on each other, suggested tracks, every lesson in order and your saved progress."
+description: "The full roadmap of math for machine learning: how the ten phases depend on each other, suggested tracks, a week-by-week MIT OpenCourseWare study plan, the ML courses that come next, and your saved progress."
 ---
 
 # The roadmap
@@ -26,6 +26,8 @@ graph LR
   OP --> ST
   CA --> SD[10 · Signals & Dynamics]
   LA --> SD
+  ST --> ML[[ML track: 6.036 → 15.773 → 6.7960]]
+  IT --> ML
 ```
 
 !!! tip "Interleaving is allowed"
@@ -37,7 +39,7 @@ You don't have to do everything in order. Pick the track that matches your goal.
 
 === "Machine learning / deep learning"
 
-    Phases **1 → 2 → 3 → 4 → 5 → 6 → 7 → 8**.
+    Phases **1 → 2 → 3 → 4 → 5 → 6 → 7 → 8**, then [the ML track](#after-phase-8-the-ml-track). Phases 9 and 10 are not needed to start it.
 
     You may skip:
 
@@ -58,6 +60,39 @@ You don't have to do everything in order. Pick the track that matches your goal.
 === "Physics foundations"
 
     Phases **1 → 2 → 3 → 4 → 10**, with Phase 5 for statistical mechanics and quantum measurement.
+
+## The study plan, week by week
+
+Each phase pairs the lessons on this site with a full MIT OpenCourseWare course: watch the lecture, read its notes, then do problems. The weeks assume **8–10 hours a week**; at 15+ hours a week, halve them. Every lesson links its matching lectures, and every phase page lists the course, its playlist and its notes.
+
+| Weeks | Phase | MIT course (videos and notes) |
+|---|---|---|
+| 1–3 | [1 · Foundations](../foundations/index.md) | [6.042J](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) Unit 1 · [videos](https://www.youtube.com/playlist?list=PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ) |
+| 4–11 | [2 · Calculus](../calculus/index.md) | [18.01SC](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) · [videos](https://www.youtube.com/playlist?list=PL590CCC2BC5AF3BC1) |
+| 12–22 | [3 · Linear Algebra](../linear-algebra/index.md) | [18.06SC](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) · [videos](https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8), then [18.065](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) L1–9 · [videos](https://www.youtube.com/playlist?list=PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k) |
+| 23–28 | [4 · Multivariable](../multivariable/index.md) | [18.02SC](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/) Units 1–2 · [videos](https://www.youtube.com/playlist?list=PL4C4C8A7D06566F38), then 18.065 L15–16 |
+| 29–36 | [5 · Probability](../probability/index.md) | [18.05](https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/) classes 1–8, then [6.041SC](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) L1–20 · [videos](https://www.youtube.com/playlist?list=PLUl4u3cNGP61MdtwGTqZA0MreSaDybji8) |
+| 37–41 | [6 · Statistics](../statistics/index.md) | 18.05 classes 10–26, then 6.041SC L21–25 |
+| 42–47 | [7 · Optimization](../optimization/index.md) | 18.065 L10–36, especially **L19–27** |
+| 48–50 | [8 · Information Theory](../information-theory/index.md) | MacKay, [*ITILA*](https://www.inference.org.uk/itila/) Ch. 1–2, 4–6 · [videos](https://www.inference.org.uk/itprnn_lectures/) |
+| 51–75 | **ML track** | see [below](#after-phase-8-the-ml-track) |
+| any time | [9 · Discrete](../discrete/index.md) *(optional)* | 6.042J Units 2–3, about 4 weeks |
+| any time | [10 · Signals & Dynamics](../further/index.md) *(optional)* | [18.03SC](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/) · [videos](https://www.youtube.com/playlist?list=PL64BDFBDA2AF24F7E), about 8 weeks; ideally before 6.7960 |
+
+The math takes about **12 months** and the ML track about **6 more**.
+
+## After Phase 8: the ML track
+
+By the end of Phase 8 you have every piece of math the three MIT machine-learning courses use. Take them in this order:
+
+| Weeks | Course | What it adds | Videos |
+|---|---|---|---|
+| 51–58 | [**6.036** Intro to Machine Learning](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/) | the ML setup, linear classifiers, gradient descent, neural nets, backprop, CNNs, RNNs. Read the [official notes](https://introml.mit.edu/notes/) and do the labs on the [Open Learning Library](https://openlearninglibrary.mit.edu/). | [playlist](https://www.youtube.com/playlist?list=PLxC_ffO4q_rW0bqQB80_vcQB09HOA3ClV) |
+| 59–63 | [**15.773** Hands-On Deep Learning](https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/) | CNNs, embeddings, transformers, LLMs, RAG and LoRA fine-tuning, with real code | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP60YyhMjYmXuVmX562QcClSp) |
+| 64–75 | [**6.7960** Deep Learning](https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/) | *why* it works: approximation, generalization, transformers, scaling laws, language models | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP63URZnh5iqBzDTDYPUTQT-8) |
+
+- **Earliest start:** after Phase 6, take 6.036 alongside Phase 7. Don't start 6.7960 before finishing Phases 7 and 8.
+- **Then build an LLM yourself.** Work through [LLM Deep Dive](https://kdellis135.github.io/llm_deep_dive/), the companion site that goes from this math to a working GPT, then take Stanford [CS336 *Language Modeling from Scratch*](https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV) as the capstone.
 
 ## All lessons
 
@@ -147,4 +182,4 @@ Each lesson shows ✓ here once you've marked it complete.
 - 🎯 **After Phase 3**: you understand what every line of `numpy.linalg` does.
 - 🎯 **After Phase 4**: you can derive backpropagation by hand.
 - 🎯 **After Phase 6**: you know why "minimize mean squared error" and "maximize likelihood" are the same thing.
-- 🎯 **After Phase 8**: you know exactly what the cross-entropy loss of a language model measures.
+- 🎯 **After Phase 8**: you know exactly what the cross-entropy loss of a language model measures, and you are ready for the ML track.

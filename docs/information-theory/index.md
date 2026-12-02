@@ -35,3 +35,10 @@ Entropy is the average surprise. Everything else is built from comparing surpris
 
 !!! tip "Prerequisites"
     [Random variables and expectation](../probability/random-variables.md), [logarithms](../foundations/exp-log-trig.md), and [Jensen's inequality](../optimization/convexity.md#5-jensens-inequality).
+
+!!! abstract "Study it alongside: MacKay (no MIT course covers this)"
+    **About 3 weeks.** Read David MacKay, [*Information Theory, Inference, and Learning Algorithms*](https://www.inference.org.uk/itila/) (free), **chapters 1–2 and 4–6**, and watch his [lecture videos](https://www.inference.org.uk/itprnn_lectures/).
+
+    ✅ Done when you can explain why minimizing cross-entropy loss = maximizing likelihood = minimizing KL divergence. That one idea is how every language model is trained.
+
+    **You're ready for the ML track now.** See [After Phase 8](../start/roadmap.md#after-phase-8-the-ml-track) on the roadmap.

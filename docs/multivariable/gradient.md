@@ -6,6 +6,8 @@ description: "Partial derivatives and the gradient: what differentiability reall
 
 <div class="lesson-meta" markdown>
 **Phase 4 · Lesson 1** · ⏱ ~3 hours · Needs: [Derivatives](../calculus/derivatives.md), [Vectors and the dot product](../linear-algebra/vectors.md)
+
+:material-youtube: **MIT lectures:** 18.02 [L8 Partial derivatives](https://www.youtube.com/watch?v=dK3NEf13nPc) · [L12 Gradient and directional derivative](https://www.youtube.com/watch?v=2XraaWefBd8)
 </div>
 
 A loss function depends on many parameters at once. To decrease it we need to know:

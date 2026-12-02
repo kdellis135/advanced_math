@@ -6,6 +6,8 @@ description: "The derivative as the best linear approximation, with proofs of th
 
 <div class="lesson-meta" markdown>
 **Phase 2 · Lesson 2** · ⏱ ~4 hours · Needs: [Limits and continuity](limits.md)
+
+:material-youtube: **MIT lectures:** 18.01 [Derivatives](https://www.youtube.com/watch?v=7K1sB05pE0A) · [Product, quotient, chain rule](https://www.youtube.com/watch?v=4sTKcvYMNxk) · [Implicit differentiation](https://www.youtube.com/watch?v=5q_3FDOkVRQ)
 </div>
 
 You probably remember the derivative rules. This lesson proves them.

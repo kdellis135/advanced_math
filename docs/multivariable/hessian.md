@@ -6,6 +6,8 @@ description: "The Hessian matrix and second-order Taylor expansion: classifying 
 
 <div class="lesson-meta" markdown>
 **Phase 4 · Lesson 3** · ⏱ ~3 hours · Needs: [Jacobians and the chain rule](chain-rule.md), [Symmetric matrices](../linear-algebra/spectral.md)
+
+:material-youtube: **MIT lectures:** 18.02 [L9 Max-min problems](https://www.youtube.com/watch?v=UYe98CcxPbs) · [L10 Second derivative test](https://www.youtube.com/watch?v=3_goGnJm5sA) · 18.06 [L27 Positive definite and minima](https://www.youtube.com/watch?v=vF7eyJ2g3kU)
 </div>
 
 The gradient tells you the slope. The **Hessian** tells you the curvature:

@@ -6,6 +6,8 @@ description: "Matrices are linear transformations: two ways to read a matrix tim
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 2** · ⏱ ~3 hours · Needs: [Vectors and the dot product](vectors.md), [Sets, functions](../foundations/sets-functions.md) (composition)
+
+:material-youtube: **MIT lectures:** 18.06 [L3 Multiplication and inverses](https://www.youtube.com/watch?v=FX4C-JpTFgY) · [L30 Linear transformations](https://www.youtube.com/watch?v=Ts3o2I8_Mxc) · 18.065 [L1 Column space of A](https://www.youtube.com/watch?v=YiqIkSHSmyc)
 </div>
 
 At school a matrix is a grid of numbers with a strange multiplication rule. That's the bookkeeping, not the idea.

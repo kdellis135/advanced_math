@@ -6,6 +6,8 @@ description: "Constrained optimization: inequality constraints, the KKT conditio
 
 <div class="lesson-meta" markdown>
 **Phase 7 · Lesson 3** · ⏱ ~3 hours · Needs: [Lagrange multipliers](../multivariable/lagrange.md), [Convexity and Jensen](convexity.md)
+
+:material-youtube: **MIT lectures:** 18.065 [L11 Minimizing ‖x‖ subject to Ax = b](https://www.youtube.com/watch?v=MuEW9pG9oxE) · [L24 Linear programming and duality](https://www.youtube.com/watch?v=feb9j65Iz4w) · 18.02 [L13 Lagrange multipliers](https://www.youtube.com/watch?v=15HVevXRsBA)
 </div>
 
 Lagrange multipliers handle equality constraints. Real problems also have **inequalities**:

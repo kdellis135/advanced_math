@@ -6,6 +6,8 @@ description: "Eigenvalues and eigenvectors explained visually: the characteristi
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 7** · ⏱ ~4 hours · Needs: [Determinants](determinants.md), [Vector spaces, basis, rank](vector-spaces.md), [Complex numbers](../foundations/complex-numbers.md)
+
+:material-youtube: **MIT lectures:** 18.06 [L21 Eigenvalues](https://www.youtube.com/watch?v=cdZnhQjJu4I) · [L22 Diagonalization and powers](https://www.youtube.com/watch?v=13r9QY6cmjc) · 18.065 [L4 Eigenvalues](https://www.youtube.com/watch?v=k095NdrHxY4)
 </div>
 
 Most vectors change direction when a matrix acts on them. A few special ones don't: they only get stretched (or flipped). These **eigenvectors** reveal the matrix's skeleton.

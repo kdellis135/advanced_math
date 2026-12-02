@@ -6,6 +6,8 @@ description: "Sets, functions, injections and bijections, and summation notation
 
 <div class="lesson-meta" markdown>
 **Phase 1 · Lesson 2** · ⏱ ~2.5 hours · Needs: [Logic and proofs](logic-and-proofs.md)
+
+:material-youtube: **MIT lectures:** 6.042J [Sets](https://www.youtube.com/watch?v=KZ7jjLTQ9r4) · [Set operations](https://www.youtube.com/watch?v=Mhip1rljvRo) · [Relations](https://www.youtube.com/watch?v=FkfsmwAtDdY) · [Functions as mappings](https://www.youtube.com/watch?v=gFD1Lp6zK3w) · [Countable sets](https://www.youtube.com/watch?v=AipSRi3CyLg)
 </div>
 
 Sets and functions are the nouns and verbs of mathematics. You already know them informally.

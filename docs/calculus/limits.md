@@ -6,6 +6,8 @@ description: "The epsilon-delta definition of a limit built up step by step, wit
 
 <div class="lesson-meta" markdown>
 **Phase 2 · Lesson 1** · ⏱ ~3.5 hours · Needs: [Logic and proofs](../foundations/logic-and-proofs.md) (quantifiers!)
+
+:material-youtube: **MIT lectures:** 18.01 [Limits and continuity](https://www.youtube.com/watch?v=ryLdyDrBfvI) · [Trig limits](https://www.youtube.com/watch?v=kCPVBl953eY)
 </div>
 
 All of calculus rests on one idea: what happens to $f(x)$ as $x$ gets *close* to $a$, without caring what happens *at* $a$.

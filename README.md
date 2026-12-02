@@ -19,6 +19,8 @@ Ten phases, 45 lessons, each with exercises and hidden solutions:
 9. **Discrete Math & Algorithms**: Big-O, recurrences and the master theorem, graphs, number theory and RSA
 10. **Signals & Dynamics**: differential equations, Fourier series and transforms, the FFT
 
+Every lesson links its matching MIT OpenCourseWare lecture videos, and each phase page names the MIT course to study alongside it (playlist plus official notes). The [roadmap](https://kdellis135.github.io/advanced_math/start/roadmap/) has the week-by-week plan and the ML track that follows (MIT 6.036 → 15.773 → 6.7960), leading into the companion site [LLM Deep Dive](https://kdellis135.github.io/llm_deep_dive/).
+
 ## Running locally
 
 ```bash

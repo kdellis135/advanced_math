@@ -6,6 +6,8 @@ description: "The singular value decomposition for every matrix, where it comes 
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 9** · ⏱ ~4 hours · Needs: [Symmetric matrices and the spectral theorem](spectral.md)
+
+:material-youtube: **MIT lectures:** 18.06 [L29 SVD](https://www.youtube.com/watch?v=TX_vooSnhm8) · 18.065 [L6 SVD](https://www.youtube.com/watch?v=rYz83XPxiZo) · [L7 Eckart–Young](https://www.youtube.com/watch?v=Y4f7K9XF04k) · 18.06 [L33 Pseudoinverse](https://www.youtube.com/watch?v=Go2aLo7ZOlU)
 </div>
 
 The spectral theorem only works for symmetric matrices. The **singular value decomposition** works for *every* matrix, square or not:

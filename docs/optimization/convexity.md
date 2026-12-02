@@ -6,6 +6,8 @@ description: "Convex sets and convex functions, why every local minimum of a con
 
 <div class="lesson-meta" markdown>
 **Phase 7 · Lesson 1** · ⏱ ~3 hours · Needs: [The Hessian](../multivariable/hessian.md), [Symmetric matrices](../linear-algebra/spectral.md)
+
+:material-youtube: **MIT lectures:** 18.065 [L21 Minimizing a function step by step](https://www.youtube.com/watch?v=nvXRJIBOREc)
 </div>
 
 Most optimization problems are hard. A function can have countless local minima, and no local method can tell whether a better one exists elsewhere.

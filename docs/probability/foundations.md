@@ -6,6 +6,8 @@ description: "The axioms of probability, conditional probability, the law of tot
 
 <div class="lesson-meta" markdown>
 **Phase 5 · Lesson 2** · ⏱ ~3.5 hours · Needs: [Counting](counting.md), [Sets](../foundations/sets-functions.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L1 Probability models](https://www.youtube.com/watch?v=j9WZyLZCBzs) · [L2 Conditioning and Bayes](https://www.youtube.com/watch?v=TluTv5V0RmE) · [L3 Independence](https://www.youtube.com/watch?v=19Ql_Q3l0GA)
 </div>
 
 Probability theory starts from three simple axioms.

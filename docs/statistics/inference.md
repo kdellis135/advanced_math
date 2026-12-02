@@ -6,6 +6,8 @@ description: "Standard errors, confidence intervals and hypothesis tests explain
 
 <div class="lesson-meta" markdown>
 **Phase 6 · Lesson 3** · ⏱ ~2.5 hours · Needs: [Inequalities and limit theorems](../probability/limit-theorems.md), [Estimation](estimation.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L24 Classical inference II](https://www.youtube.com/watch?v=tBUHRpFZy0s) · [L25 Classical inference III](https://www.youtube.com/watch?v=rYefUsYuEp0) · 18.650 [Hypothesis testing](https://www.youtube.com/watch?v=phbw9r1iUDI)
 </div>
 
 An estimate without an error bar is half an answer.

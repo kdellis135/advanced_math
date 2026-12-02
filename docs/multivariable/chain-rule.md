@@ -6,6 +6,8 @@ description: "Jacobians and the multivariable chain rule, computational graphs, 
 
 <div class="lesson-meta" markdown>
 **Phase 4 · Lesson 2** · ⏱ ~4 hours · Needs: [Partial derivatives and the gradient](gradient.md), [Matrices are transformations](../linear-algebra/matrices.md)
+
+:material-youtube: **MIT lectures:** 18.02 [L11 Chain rule](https://www.youtube.com/watch?v=7eZVshlT33Q) · 18.065 [L27 Backpropagation](https://www.youtube.com/watch?v=lZrIPRnoGQQ)
 </div>
 
 A neural network is a long composition of functions, each turning a vector into another vector.

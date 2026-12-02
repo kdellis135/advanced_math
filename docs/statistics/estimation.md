@@ -6,6 +6,8 @@ description: "Maximum likelihood estimation and MAP: what makes an estimator goo
 
 <div class="lesson-meta" markdown>
 **Phase 6 · Lesson 1** · ⏱ ~4 hours · Needs: [The distribution zoo](../probability/distributions.md), [Matrix calculus](../multivariable/matrix-calculus.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L21 Bayesian inference](https://www.youtube.com/watch?v=1jDBM9UM9xk) · [L22 Bayesian inference II](https://www.youtube.com/watch?v=XtNXQJkgkhI) · 18.650 [Maximum likelihood](https://www.youtube.com/watch?v=rLlZpnT02ZU) · [MLE, continued](https://www.youtube.com/watch?v=0Va2dOLqUfM)
 </div>
 
 You have data and a family of models with unknown parameters. Which parameters are best?

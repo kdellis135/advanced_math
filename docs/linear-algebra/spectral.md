@@ -6,6 +6,8 @@ description: "The spectral theorem for symmetric matrices with proof, quadratic 
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 8** · ⏱ ~3 hours · Needs: [Eigenvalues and eigenvectors](eigen.md), [Orthogonality](orthogonality.md)
+
+:material-youtube: **MIT lectures:** 18.06 [L25 Symmetric matrices](https://www.youtube.com/watch?v=UCc9q_cAhho) · [L27 Positive definite matrices](https://www.youtube.com/watch?v=vF7eyJ2g3kU) · 18.065 [L5 Positive definite](https://www.youtube.com/watch?v=xsP-S7yKaRA)
 </div>
 
 General matrices can be badly behaved:

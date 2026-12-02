@@ -31,3 +31,13 @@ The chain rule becomes matrix multiplication. Applied to a neural network, it be
 
 !!! tip "Prerequisites"
     You need [Derivatives](../calculus/derivatives.md) (especially the chain rule and the linear-approximation view) and Phase 3 up to [Eigenvalues](../linear-algebra/eigen.md) and the [spectral theorem](../linear-algebra/spectral.md).
+
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 6 weeks** at 8–10 hours a week. Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**18.02SC** Multivariable Calculus](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/) | **Unit 1 (vectors, matrices) and Unit 2 (partial derivatives)** are the core. In Unit 3, do double integrals and change of variables. Unit 4 is optional. | [playlist](https://www.youtube.com/playlist?list=PL4C4C8A7D06566F38) | [download](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/download/) |
+    | [**18.065** Matrix Methods in Data Analysis and ML (Strang)](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/) | Then lectures 15–16 (derivatives of matrices) and 27 (backpropagation) as a bridge to matrix calculus. | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP63oMNUHXqIUcrkS2PivhN3k) | [download](https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/download/) |
+
+    ✅ Done when you can derive the gradient of $\|Ax-b\|^2$ and run backprop on a 2-layer network by hand.

@@ -6,6 +6,8 @@ description: "The bias–variance decomposition derived, underfitting vs overfit
 
 <div class="lesson-meta" markdown>
 **Phase 6 · Lesson 2** · ⏱ ~3 hours · Needs: [Estimation, MLE and MAP](estimation.md), [Orthogonality and least squares](../linear-algebra/orthogonality.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L23 Classical inference](https://www.youtube.com/watch?v=4UJc0S8APm4) · 18.650 [Regression](https://www.youtube.com/watch?v=yP1S37BiEsQ)
 </div>
 
 A model that fits its training data perfectly can still be useless on new data. Why?

@@ -6,6 +6,8 @@ description: "Matrix calculus for machine learning: layout conventions, the diff
 
 <div class="lesson-meta" markdown>
 **Phase 4 · Lesson 4** · ⏱ ~3 hours · Needs: [Jacobians, the chain rule and backprop](chain-rule.md), [Hessian](hessian.md)
+
+:material-youtube: **MIT lectures:** 18.065 [L15 Derivative dA/dt](https://www.youtube.com/watch?v=z3SmljnD_nQ) · [L16 Derivatives of inverse and singular values](https://www.youtube.com/watch?v=AdTvkFsqcDc) · [L27 Backpropagation](https://www.youtube.com/watch?v=lZrIPRnoGQQ)
 </div>
 
 ML papers write gradients of vector and matrix expressions in one line:

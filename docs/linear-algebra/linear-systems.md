@@ -6,6 +6,8 @@ description: "Solving Ax = b: the row and column pictures, Gaussian elimination,
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 3** · ⏱ ~2.5 hours · Needs: [Matrices are transformations](matrices.md)
+
+:material-youtube: **MIT lectures:** 18.06 [L2 Elimination](https://www.youtube.com/watch?v=QVKj3LADCnA) · [L3 Inverses](https://www.youtube.com/watch?v=FX4C-JpTFgY) · [L4 A = LU](https://www.youtube.com/watch?v=MsIvs_6vC38)
 </div>
 
 Solving $A\vv x = \vv b$ is the most common computation in applied math. Behind every least-squares fit, every Newton step and every physics simulation there's a linear system.

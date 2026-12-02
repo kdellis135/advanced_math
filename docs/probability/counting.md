@@ -6,6 +6,8 @@ description: "Counting for probability: the sum and product rules, permutations,
 
 <div class="lesson-meta" markdown>
 **Phase 5 · Lesson 1** · ⏱ ~2.5 hours · Needs: [Logic and proofs](../foundations/logic-and-proofs.md) (induction), [Sets](../foundations/sets-functions.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L4 Counting](https://www.youtube.com/watch?v=6oV3pKLgW2I) · 6.042J [Sum and product rules](https://www.youtube.com/watch?v=yTrtVwKZkwU) · [Binomial theorem](https://www.youtube.com/watch?v=jwjDj4GoSV0) · [Inclusion–exclusion](https://www.youtube.com/watch?v=nwpzBE9IwJQ)
 </div>
 
 When all outcomes are equally likely, probability is counting: $P(A) = \frac{|A|}{|\Omega|}$.

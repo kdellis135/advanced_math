@@ -6,6 +6,8 @@ description: "Graph theory for computing: trees, BFS and DFS, DAGs and topologic
 
 <div class="lesson-meta" markdown>
 **Phase 9 · Lesson 3** · ⏱ ~3 hours · Needs: [Logic and proofs](../foundations/logic-and-proofs.md) (induction), [Asymptotics](asymptotics.md); [Matrices](../linear-algebra/matrices.md) and [Eigenvalues](../linear-algebra/eigen.md) for §6
+
+:material-youtube: **MIT lectures:** 6.042J [Digraphs](https://www.youtube.com/watch?v=MX-mBxt6huU) · [DAGs](https://www.youtube.com/watch?v=Sdw8_0RDZuw) · [Degree](https://www.youtube.com/watch?v=TIpnudrzvgg) · [Trees](https://www.youtube.com/watch?v=ZEsk64C0fJg) · 18.06 [L12 Graphs and incidence matrices](https://www.youtube.com/watch?v=6-wh6yvk6uc)
 </div>
 
 A graph is the simplest structure that captures *relationships*: road networks, social networks, the web, molecules, dependencies between tasks, and the computational graph of a neural network.

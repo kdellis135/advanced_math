@@ -6,6 +6,8 @@ description: "Infinite series, power series and Taylor polynomials, with Taylor'
 
 <div class="lesson-meta" markdown>
 **Phase 2 · Lesson 5** · ⏱ ~4 hours · Needs: [Integrals](integrals.md), [Using derivatives](applications.md)
+
+:material-youtube: **MIT lectures:** 18.01 [Infinite series](https://www.youtube.com/watch?v=MK_0QHbUnIA) · [Power and Taylor series](https://www.youtube.com/watch?v=wOHrNt9ScYs) · [Taylor series, continued](https://www.youtube.com/watch?v=--lPz7VFnKI)
 </div>
 
 The derivative gives the best *linear* approximation of a function. Why stop there?

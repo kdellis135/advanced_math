@@ -121,3 +121,6 @@
 
 /* Exercises: each "Check yourself" question gets a little separation */
 .md-typeset details.success { margin-top: .6em; margin-bottom: 1.8em; }
+
+/* MIT lecture row inside the lesson header box: always on its own line */
+.md-typeset .lesson-meta p + p { flex-basis: 100%; }

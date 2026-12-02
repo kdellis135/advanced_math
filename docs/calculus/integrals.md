@@ -6,6 +6,8 @@ description: "Integrals as limits of sums, the fundamental theorem of calculus w
 
 <div class="lesson-meta" markdown>
 **Phase 2 · Lesson 4** · ⏱ ~3.5 hours · Needs: [Derivatives](derivatives.md), [Using derivatives](applications.md) (MVT)
+
+:material-youtube: **MIT lectures:** 18.01 [Antiderivatives, substitution](https://www.youtube.com/watch?v=-MI0b4h3rS0) · [Riemann sums](https://www.youtube.com/watch?v=hjZhPczMkL4) · [Fundamental theorem](https://www.youtube.com/watch?v=1RLctDS2hUQ) · [Second fundamental theorem](https://www.youtube.com/watch?v=Pd2xP5zDsRw) · [Integration by parts](https://www.youtube.com/watch?v=aeXp1zC6Hls) · [Improper integrals](https://www.youtube.com/watch?v=KhwQKE_tld0)
 </div>
 
 The integral answers "how much in total?":

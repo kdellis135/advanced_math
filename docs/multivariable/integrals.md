@@ -6,6 +6,8 @@ description: "Double integrals, change of variables and the Jacobian determinant
 
 <div class="lesson-meta" markdown>
 **Phase 4 · Lesson 5** · ⏱ ~3 hours · Needs: [Integrals](../calculus/integrals.md), [Determinants](../linear-algebra/determinants.md), [Jacobians](chain-rule.md)
+
+:material-youtube: **MIT lectures:** 18.02 [L16 Double integrals](https://www.youtube.com/watch?v=YP_B0AapU0c) · [L17 Polar coordinates](https://www.youtube.com/watch?v=60e4hdCi1D4) · [L18 Change of variables](https://www.youtube.com/watch?v=UZb9hZIAvL4)
 </div>
 
 Probability over several variables lives in multiple integrals:

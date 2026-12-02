@@ -6,6 +6,8 @@ description: "Markov's and Chebyshev's inequalities, the law of large numbers, t
 
 <div class="lesson-meta" markdown>
 **Phase 5 · Lesson 6** · ⏱ ~3.5 hours · Needs: [Several random variables](joint.md), [Series and Taylor](../calculus/series-taylor.md)
+
+:material-youtube: **MIT lectures:** 6.041 [L19 Law of large numbers](https://www.youtube.com/watch?v=3eiio3Tw7UQ) · [L20 Central limit theorem](https://www.youtube.com/watch?v=Tx7zzD4aeiA)
 </div>
 
 Individual random events are unpredictable. Averages of many of them are almost certain. This lesson proves it:

@@ -6,6 +6,8 @@ description: "Number theory for computing: divisibility, the GCD and Euclid's al
 
 <div class="lesson-meta" markdown>
 **Phase 9 · Lesson 4** · ⏱ ~3 hours · Needs: [Logic and proofs](../foundations/logic-and-proofs.md)
+
+:material-youtube: **MIT lectures:** 6.042J [Euclidean algorithm](https://www.youtube.com/watch?v=dW0f62lcCLE) · [Congruence mod n](https://www.youtube.com/watch?v=KvtLWgCTwn4) · [Euler's function](https://www.youtube.com/watch?v=TeRYL7kkhqs) · [RSA](https://www.youtube.com/watch?v=ZUZ8VbX1YNQ)
 </div>
 
 Integers and remainders are the native arithmetic of computers:

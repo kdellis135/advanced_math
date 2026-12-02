@@ -6,6 +6,8 @@ description: "Lagrange multipliers explained with the level-set picture: the met
 
 <div class="lesson-meta" markdown>
 **Phase 4 · Lesson 6** · ⏱ ~2.5 hours · Needs: [Partial derivatives and the gradient](gradient.md)
+
+:material-youtube: **MIT lectures:** 18.02 [L13 Lagrange multipliers](https://www.youtube.com/watch?v=15HVevXRsBA) · [L14 Non-independent variables](https://www.youtube.com/watch?v=23xbkrpQuAo)
 </div>
 
 Real optimization problems come with constraints:

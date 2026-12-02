@@ -29,3 +29,10 @@ This phase depends only on [Phase 1](../foundations/index.md), so you can start 
 4. [Number theory for computing](number-theory.md): Euclid's algorithm, modular arithmetic, Fermat's little theorem, RSA.
 
 </div>
+
+!!! abstract "Study it with MIT OpenCourseWare"
+    Watch the lectures, read the notes, do the problem sets. Plan on **about 4 weeks** at 8–10 hours a week (optional for ML). Each lesson above links its matching lectures.
+
+    | Course | What to do | Videos | Notes |
+    |---|---|---|---|
+    | [**6.042J** Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) | Units 2–3, sessions 12–24: number theory (through RSA), digraphs and partial orders, graphs, sums and asymptotics. | [playlist](https://www.youtube.com/playlist?list=PLUl4u3cNGP60UlabZBeeqOuoLuj_KNphQ) | [download](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/download/) |

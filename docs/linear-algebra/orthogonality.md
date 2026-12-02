@@ -6,6 +6,8 @@ description: "Orthogonal projection onto lines and subspaces, least squares regr
 
 <div class="lesson-meta" markdown>
 **Phase 3 · Lesson 6** · ⏱ ~3.5 hours · Needs: [Vector spaces, basis, rank](vector-spaces.md), [Vectors and the dot product](vectors.md)
+
+:material-youtube: **MIT lectures:** 18.06 [L14 Orthogonal subspaces](https://www.youtube.com/watch?v=YzZUIYRCE38) · [L15 Projections](https://www.youtube.com/watch?v=Y_Ac6KiQ1t0) · [L16 Least squares](https://www.youtube.com/watch?v=osh80YCg_GM) · [L17 Gram–Schmidt](https://www.youtube.com/watch?v=0MtwqhIwdrI) · 18.065 [L9 Four ways to do least squares](https://www.youtube.com/watch?v=ZUU57Q3CFOU)
 </div>
 
 Real data never fits a model exactly. The system $A\vv x = \vv b$ usually has *no* solution:
