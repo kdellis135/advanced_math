@@ -24,6 +24,7 @@ No hand-waving, and no detours into material you will never use.
 
 [Start here :material-arrow-right:](start/index.md){ .md-button .md-button--primary }
 [See the roadmap](start/roadmap.md){ .md-button }
+[Free resources](reference/resources.md){ .md-button }
 
 ---
 
@@ -103,6 +104,26 @@ Every lesson tells you which of these ideas it is using, so the pieces connect i
     Differential equations and Fourier analysis: the bridge to physics, signal processing and modern ML.
 
     [:octicons-arrow-right-24: Begin](further/index.md)
+
+</div>
+
+## Reference
+
+Keep these open while you work through the phases.
+
+<div class="grid cards" markdown>
+
+-   :material-format-list-bulleted-square:{ .lg } **Notation cheat sheet**
+
+    The symbols used across the site, from logic and sets to probability and Greek letters, with what each one means.
+
+    [:octicons-arrow-right-24: Open](reference/notation.md)
+
+-   :material-bookshelf:{ .lg } **Free resources**
+
+    The best free courses, videos and textbooks to pair with each phase, including MIT OpenCourseWare.
+
+    [:octicons-arrow-right-24: Open](reference/resources.md)
 
 </div>
 
